@@ -52,6 +52,11 @@ Requisitos vagos
 
 ## Fluxo de caixa do projeto
 
-Dev Júnior (Eu mesmo)
-Quantidade: 1
-Valor hora: 18,40 R$
+Dev Júnior (Eu mesmo)  
+
+Quantidade: 1  
+
+Valor hora: 18,50 R$  
+
+### Custo mensal: 3.256,00 R$
+### Custo do projeto: 3.256,00 R$
