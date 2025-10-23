@@ -43,13 +43,14 @@ Requisitos vagos
 ## Riscos:
 
 * Problemas com o hardware do computador
-> Probabilidade: Baixa
-> Impacto: Alto
-> Ações de mitigação: Chorar
+ Probabilidade: Baixa  
+
+ Impacto: Alto  
+
+ Ações de mitigação: Chorar
 
 ## Fluxo de caixa do projeto
 
 Dev Júnior (Eu mesmo)
 Quantidade: 1
 Valor hora: 18,40 R$
-
