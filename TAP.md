@@ -42,7 +42,8 @@ Requisitos vagos
 
 ## Riscos:
 
-* Problemas com o hardware do computador
+* Problemas com o hardware do computador  
+
  Probabilidade: Baixa  
 
  Impacto: Alto  
