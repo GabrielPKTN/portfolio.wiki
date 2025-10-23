@@ -19,8 +19,11 @@ O projeto surge da necessidade de informar a pessoas que estão interessadas a c
 O website tem uma interface responsiva que atende todos os tamanhos de dispositivos.
 O website transmite profiossionalismo.
 
-## Gerente do Projeto: Gabriel Lacerda Correia
-## Patrocinador: Gabriel Lacerda Correia
+### Gerente do Projeto: 
+Gabriel Lacerda Correia
+
+### Patrocinador: 
+Gabriel Lacerda Correia
 
 ## Premissas e Restrições:
 
@@ -39,10 +42,10 @@ Requisitos vagos
 
 ## Riscos:
 
-Problemas com o hardware do computador
-Probabilidade: Baixa
-Impacto: Alto
-Ações de mitigação: Chorar
+* Problemas com o hardware do computador
+     Probabilidade: Baixa
+     Impacto: Alto
+     Ações de mitigação: Chorar
 
 ## Fluxo de caixa do projeto
 
