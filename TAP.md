@@ -31,7 +31,22 @@ Requisitos vagos
 
 ## Marcos:
 
-| Marcos |   Previsão   |
-|---------|----------|
-|   1.0   | 16/10/26 |
+|               Marcos              |   Previsão   |
+|-----------------------------------|--------------|
+|       Arovação do protótipo       |   SEMANA 2   |
+|   Finalização do desenvolvimento  |   SEMANA 3   |
+|        Deploy do projeto          |   SEMANA 3   |
+
+## Riscos:
+
+Problemas com o hardware do computador
+Probabilidade: Baixa
+Impacto: Alto
+Ações de mitigação: Chorar
+
+## Fluxo de caixa do projeto
+
+Dev Júnior (Eu mesmo)
+Quantidade: 1
+Valor hora: 18,40 R$
 
