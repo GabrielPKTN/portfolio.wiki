@@ -43,9 +43,9 @@ Requisitos vagos
 ## Riscos:
 
 * Problemas com o hardware do computador
-     Probabilidade: Baixa
-     Impacto: Alto
-     Ações de mitigação: Chorar
+** Probabilidade: Baixa
+** Impacto: Alto
+** Ações de mitigação: Chorar
 
 ## Fluxo de caixa do projeto
 
